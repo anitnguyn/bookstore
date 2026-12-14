@@ -25,7 +25,7 @@
 
       <section class="exam" id="noi-dung-de" aria-labelledby="exam-title">
         <div class="exam-heading">
-          <div><p class="kicker">THỬ THÁCH LẬP TRÌNH</p><h2 id="exam-title">Nội dung đề kiểm tra</h2></div>
+          <div><p class="kicker">THỬ THÁCH LẬP TRÌNH</p><h2 id="exam-title">Nội dung đề kiểm tra Dãy 2</h2></div>
           <span class="score-total">Tổng 10 điểm</span>
         </div>
         <p class="exam-note">Sử dụng mảng <code>$data</code> trong <code>data/data.php</code>. <code>chu_de</code> là danh sách mã và tên chủ đề; <code>sach</code> là danh sách sách theo mã. Mỗi sách liên kết với một chủ đề qua <code>ma_chu_de</code>. Giữ nguyên nội dung đề khi làm bài.</p>
