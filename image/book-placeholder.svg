@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title">
+  <title id="title">Bìa sách minh họa</title>
+  <rect width="320" height="240" fill="#eee9df"/>
+  <circle cx="160" cy="113" r="73" fill="#dce4d7"/>
+  <path d="M160 82c-18-12-42-12-63-4v75c21-8 45-8 63 4 18-12 42-12 63-4V78c-21-8-45-8-63 4Z" fill="#fffefa" stroke="#56765c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M160 82v75M111 96c14-3 25-2 37 3M172 99c12-5 23-6 37-3M111 113c14-3 25-2 37 3M172 116c12-5 23-6 37-3" fill="none" stroke="#9fb7a0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M160 67v-11M101 71l-8-9M219 71l8-9" fill="none" stroke="#bc754b" stroke-width="4" stroke-linecap="round"/>
+  <text x="160" y="218" fill="#56765c" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" text-anchor="middle">ẢNH BÌA MINH HỌA</text>
+</svg>
